@@ -50,7 +50,11 @@ flutter run
 ```bash
 flutter test
 ```
+## Sürüm Bilgileri
 
+- Flutter: 3.50.3
+- Dart: 3.14.3
+  
 ## Proje Sahibi
 
 Caner Aras
