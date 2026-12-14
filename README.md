@@ -1,17 +1,56 @@
-# mini_katalog
+# Mini Katalog
 
-A new Flutter project.
+Flutter ve Dart kullanılarak geliştirilmiş, ürünlerin listelenebildiği ve yönetilebildiği bir katalog uygulamasıdır.
 
-## Getting Started
+## Özellikler
 
-This project is a starting point for a Flutter application.
+- Ürünleri kartlar halinde listeleme (GridView)
+- Ürün arama ve kategori filtreleme
+- Favorilere ürün ekleme
+- Ürün ekleme, düzenleme ve silme
+- Ürün detaylarını görüntüleme
+- Fiyat ve isim bazında sıralama
+- SharedPreferences ile verileri yerel olarak saklama
 
-A few resources to get you started if this is your first Flutter project:
+## Kullanılan Teknolojiler
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- Material Design
+- SharedPreferences
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Kurulum
+
+1. Projeyi bilgisayarınıza indirin:
+
+```bash
+git clone https://github.com/canearas1/mini-katalog.git
+```
+
+2. Proje klasörüne girin:
+
+```bash
+cd mini-katalog
+```
+
+3. Paketleri yükleyin:
+
+```bash
+flutter pub get
+```
+
+4. Uygulamayı çalıştırın:
+
+```bash
+flutter run
+```
+
+## Test
+
+```bash
+flutter test
+```
+
+## Proje Sahibi
+
+Caner Aras
